@@ -15,9 +15,7 @@
 name: release-guac-visualizer-image
 
 on:
-  push:
-    tags:
-      - 'v*'
+  workflow_dispatch:
 
 permissions:
   actions: read   # for detecting the Github Actions environment.
